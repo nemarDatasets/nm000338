@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Lee et al. 2019 (Motor Imagery) — EEG dataset and OpenBMI toolbox for three BCI paradigms: an investigation into BCI illiteracy",
-  "description": "This dataset contains EEG recordings from 54 healthy participants performing a binary left/right hand motor imagery task across two sessions on different days. Each session includes offline training and online test phases of 100 trials each, recorded with 62 EEG channels and 4 EMG channels at 1000 Hz. It is the motor imagery component of a larger resource covering three BCI paradigms (MI, ERP, SSVEP), and it supports the study of BCI illiteracy and of variability in decoding performance across subjects and sessions.",
-  "methods_description": "EEG was recorded at 1000 Hz from 62 Ag/AgCl electrodes with a BrainAmp amplifier, nose-referenced and grounded at AFz, with impedance kept below 10 kOhm. Subjects sat 60 cm from a 21-inch LCD monitor and imagined grasping with the hand indicated by a left or right arrow cue for 4 s, after a 3 s fixation cross. Each of the two sessions had an offline training phase and an online test phase with visual feedback.",
+  "description": "A motor imagery EEG dataset from 54 healthy participants who performed binary left/right hand grasping imagery across two sessions on different days. It is the motor imagery portion of a larger collection that also covers ERP and SSVEP paradigms. The recordings use 62 EEG channels and 4 EMG channels at 1000 Hz, with offline training and online test phases in each session. The dataset was collected to investigate BCI illiteracy and variability in decoding performance across subjects and sessions.",
+  "methods_description": "EEG was recorded at 1000 Hz from 62 Ag/AgCl electrodes with a BrainAmp amplifier, nose-referenced and grounded at AFz, with impedance kept below 10 kOhm. Subjects sat 60 cm from a 21-inch LCD monitor and imagined grasping with the hand indicated by a left or right arrow cue for 4 s. Each of two sessions contained 100 offline training trials and 100 online test trials. Four EMG channels, questionnaires, resting-state data and artifact recordings were also collected.",
   "license": "GPL-3.0",
   "dataset_type": "derivative",
   "authors": {
@@ -37,24 +37,19 @@
       "term": "EEG"
     },
     {
-      "term": "motor imagery"
+      "term": "brain-computer interface"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "motor imagery"
     },
     {
       "term": "BCI illiteracy"
     },
     {
-      "term": "OpenBMI toolbox"
+      "term": "OpenBMI"
     },
     {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+      "term": "electromyography"
     }
   ],
   "related_identifiers": [
@@ -99,6 +94,7 @@
   ],
   "formats": [
     ".bdf",
+    ".html",
     ".json",
     ".mat",
     ".md",
@@ -106,5 +102,5 @@
     ".yaml",
     ".yml"
   ],
-  "source_hash": "9aea55c96a7241eb1d3dd9e45d92ef16b1079646f9a2c52e208acd7de2e6758d"
+  "source_hash": "60c8b27fd43c2fb5f7ce2dd01189cfd4341fdf0e5a6ab0c75560bdf41c7b925a"
 }
