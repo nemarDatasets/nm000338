@@ -1,5 +1,5 @@
 {
-  "Name": "Lee et al. 2019 (Motor Imagery) — EEG dataset and OpenBMI toolbox for three BCI paradigms: an investigation into BCI illiteracy",
+  "Name": "Lee et al. 2019 (Motor Imagery) \u2014 EEG dataset and OpenBMI toolbox for three BCI paradigms: an investigation into BCI illiteracy",
   "BIDSVersion": "1.9.0",
   "HEDVersion": "8.4.0",
   "DatasetType": "derivative",
@@ -26,10 +26,12 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "10.5524/100542"
+      "DOI": "10.5524/100542",
+      "Version": "1"
     },
     {
-      "DOI": "doi:10.1093/gigascience/giz002"
+      "DOI": "10.1093/gigascience/giz002",
+      "Version": "1"
     }
   ],
   "Keywords": [
