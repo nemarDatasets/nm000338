@@ -3,7 +3,7 @@
   "BIDSVersion": "1.9.0",
   "HEDVersion": "8.4.0",
   "DatasetType": "derivative",
-  "License": "GPL-3.0",
+  "License": "CC0-1.0",
   "Authors": [
     "Min-Ho Lee",
     "O-Yeon Kwon",
@@ -14,7 +14,7 @@
     "Siamac Fazli",
     "Seong-Whan Lee"
   ],
-  "HowToAcknowledge": "This is an Open Access article distributed under the terms of the Creative Commons Attribution License (http://creativecommons.org/licenses/by/4.0/), which permits unrestricted reuse, distribution, and reproduction in any medium, provided the original work is properly cited.",
+  "HowToAcknowledge": "Please cite: Lee, M.-H., Kwon, O.-Y., Kim, Y.-J., Kim, H.-K., Lee, Y.-E., Williamson, J., Fazli, S., & Lee, S.-W. (2019). EEG dataset and OpenBMI toolbox for three BCI paradigms: an investigation into BCI illiteracy. GigaScience, 8(5), giz002. https://doi.org/10.1093/gigascience/giz002",
   "DatasetDOI": "10.82901/nemar.nm000338",
   "GeneratedBy": [
     {
@@ -44,5 +44,5 @@
     "BCI illiteracy"
   ],
   "PublicationYear": 2019,
-  "Version": "1.0.5"
+  "Version": "1.0.6"
 }
