@@ -1,0 +1,3 @@
+1.0.6 2026-12-30
+  - Corrected License from GPL-3.0 to CC0-1.0, the license of the source deposit (GigaDB, https://doi.org/10.5524/100542).
+  - HowToAcknowledge now gives the citation of the article instead of its license text.
