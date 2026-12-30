@@ -1,10 +1,10 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Lee et al. 2019 (Motor Imagery) — EEG dataset and OpenBMI toolbox for three BCI paradigms: an investigation into BCI illiteracy",
-  "description": "A motor imagery EEG dataset from 54 healthy participants who performed binary left/right hand grasping imagery across two sessions on different days. It is the motor imagery portion of a larger collection that also covers ERP and SSVEP paradigms. The recordings use 62 EEG channels and 4 EMG channels at 1000 Hz, with offline training and online test phases in each session. The dataset was collected to investigate BCI illiteracy and variability in decoding performance across subjects and sessions.",
-  "methods_description": "EEG was recorded at 1000 Hz from 62 Ag/AgCl electrodes with a BrainAmp amplifier, nose-referenced and grounded at AFz, with impedance kept below 10 kOhm. Subjects sat 60 cm from a 21-inch LCD monitor and imagined grasping with the hand indicated by a left or right arrow cue for 4 s. Each of two sessions contained 100 offline training trials and 100 online test trials. Four EMG channels, questionnaires, resting-state data and artifact recordings were also collected.",
-  "license": "GPL-3.0",
+  "description": "A 54-subject EEG dataset of binary left/right hand motor imagery recorded over two sessions on different days, each with offline training and online test phases. It is the motor imagery component of a larger collection that also covers ERP and SSVEP paradigms, and it was used to study BCI illiteracy. EEG was recorded at 1000 Hz from 62 channels, with additional EMG channels. This record is a BIDS-formatted derivative of the original GigaDB release.",
+  "methods_description": "EEG was recorded at 1000 Hz from 62 Ag/AgCl electrodes with a BrainAmp amplifier, nose-referenced and grounded at AFz, with impedance kept below 10 kOhm. Subjects sat 60 cm from a 21-inch LCD monitor and imagined grasping with the hand indicated by a left or right arrow cue for 4 s. Each session had 100 offline training trials and 100 online test trials. Four EMG channels, resting-state data and artifact recordings were also collected.",
+  "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
     "Min-Ho Lee": {
@@ -49,7 +49,9 @@
       "term": "OpenBMI"
     },
     {
-      "term": "electromyography"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -102,5 +104,5 @@
     ".yaml",
     ".yml"
   ],
-  "source_hash": "60c8b27fd43c2fb5f7ce2dd01189cfd4341fdf0e5a6ab0c75560bdf41c7b925a"
+  "source_hash": "65fda4f5c7f4ee8268b92a64dcded21189a230f89650e76c00977dbda7d3ee2b"
 }
